@@ -19,12 +19,12 @@
     "format"
   ],
   "devDependencies": {
-    "@jcoreio/toolchain": "5.5.1",
-    "@jcoreio/toolchain-circle": "^5.5.1",
-    "@jcoreio/toolchain-esnext": "^5.5.1",
-    "@jcoreio/toolchain-mocha": "^5.5.1",
-    "@jcoreio/toolchain-semantic-release": "^5.5.1",
-    "@jcoreio/toolchain-typescript": "^5.5.1",
+    "@jcoreio/toolchain": "6.0.9",
+    "@jcoreio/toolchain-circle": "^6.0.9",
+    "@jcoreio/toolchain-esnext": "^6.0.9",
+    "@jcoreio/toolchain-mocha": "^6.0.9",
+    "@jcoreio/toolchain-semantic-release": "^6.0.9",
+    "@jcoreio/toolchain-typescript": "^6.0.9",
     "@types/chai": "^4.3.5",
     "@types/mocha": "^10.0.1",
     "chai": "^4.3.7",
@@ -70,6 +70,6 @@
     }
   },
   "@jcoreio/toolchain": {
-    "migratedVersion": "5.5.1"
+    "migratedVersion": "6.0.9"
   }
 }
