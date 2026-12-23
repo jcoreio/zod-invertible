@@ -10,6 +10,7 @@ declare zod schemas that can be inverted to format from output to input
 
 # Limitations and notes
 
+`zod-invertible` currently works with `zod` v3.
 `zod-invertible` doesn't support the following schemas, and `invert` will throw an error if it encounters them:
 
 - `z.preprocess(...)`
